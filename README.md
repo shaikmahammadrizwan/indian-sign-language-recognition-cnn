@@ -16,6 +16,8 @@ The project aims to explore the application of artificial intelligence and compu
 - Test the trained model on externally sourced images.
 - Save and verify the trained model for future applications.
 
+## Dataset Link : https://drive.google.com/file/d/115xDUKVYBhP9xFK8qaDJlTTkPAG8d8yF/view?usp=sharing
+
 ## Dataset Description
 
 The dataset consists of Indian Sign Language alphabet images representing 24 classes, excluding J and Z.
